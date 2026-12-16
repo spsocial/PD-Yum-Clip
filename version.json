@@ -1,8 +1,14 @@
 {
-  "latest": "1.17",
-  "downloadUrl": "https://github.com/spsocial/PD-Yum-Clip/releases/download/v1.17/PD-Yum-Clip-v1.17.zip",
-  "changelog": "🛠️ PD Yum Clip v1.17 — 💬 ปุ่มแจ้งปัญหาในโปรแกรม (แนบรูป+log ส่งถึงทีมตรง ดูคำตอบได้ในนี้) · 🔔 เด้งบอกทันทีเมื่อมีเวอร์ชันใหม่ · 🧯 ดึงคลิป TikTok ไฟล์ใหญ่ไม่ติดลิมิต 64MiB · 🔧 แก้เชื่อมเพจ FB/ดึงลิงก์สินค้าจากหน้าเว็บ · 🚀 คีย์ PD Yum เดิมใช้ใน PD App ได้ฟรี (ฟีเจอร์ครบกว่า อัปเดตตัวเอง)",
+  "latest": "1.18",
+  "downloadUrl": "https://github.com/spsocial/PD-Yum-Clip/releases/download/v1.18/PD-Yum-Clip-v1.18.zip",
+  "changelog": "🛠️ PD Yum Clip v1.18 — 📦 แก้โพสต์ Facebook คลิปใหญ่ขึ้น \"Unexpected end of JSON input\" (คลิปเกิน 40MB อัปแบบแบ่งท่อน) · ถ้า Facebook ไม่รับคลิป บอกสาเหตุเป็นภาษาไทยแทนข้อความ error ภาษาอังกฤษ",
   "versions": [
+    {
+      "version": "1.18",
+      "date": "2026-12-16",
+      "changelog": "🛠️ PD Yum Clip v1.18 — 📦 แก้โพสต์ Facebook คลิปใหญ่ขึ้น \"Unexpected end of JSON input\" (คลิปเกิน 40MB อัปแบบแบ่งท่อน) · ถ้า Facebook ไม่รับคลิป บอกสาเหตุเป็นภาษาไทยแทนข้อความ error ภาษาอังกฤษ",
+      "downloadUrl": "https://github.com/spsocial/PD-Yum-Clip/releases/download/v1.18/PD-Yum-Clip-v1.18.zip"
+    },
     {
       "version": "1.17",
       "note": "💬 แจ้งปัญหาในโปรแกรม + 🔔 เด้งแจ้งเวอร์ชันใหม่ + 🧯 คลิป TikTok ใหญ่ไม่ติด 64MiB + 🔧 แก้เชื่อมเพจ/ดึงลิงก์ + 🚀 แบนเนอร์ PD App"
